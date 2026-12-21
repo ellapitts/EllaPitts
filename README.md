@@ -12,9 +12,8 @@
 
 <br>
 
-I'm a Computer Science master's student at Northeastern. Before CS, I studied German and Spanish at University College Dublin and Vienna, which is where I started thinking about how people and technology meet and connect, especially through language.
-
-Now I'm interested in how language models reason, communicate, and behave with each other, and how we can understand them well enough to trust them.
+I'm a Computer Science master's student at Northeastern. Before CS, I studied German and Spanish at University College Dublin, which is where I started thinking about how people and technology meet and connect, especially through language.
+Now I'm interested in the intersection of machine learning research and practical AI systems—specifically how LLMs and agents reason, communicate, and behave with each other, and how we can evaluate and understand them well enough to trust them in real-world workflows.
 
 ### Things I've made
 
