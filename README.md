@@ -23,14 +23,12 @@ Now I'm interested in how language models reason, communicate, and behave with e
 <td width="50%" valign="top">
 
 **[Does Localization Inform Editing?](https://github.com/ellapitts/knowledge-localization-replication)**<br>
-✏️ YOUR WORDS: one sentence on the question you tested.<br>
 <sub>Python · PyTorch · GPT-2 XL · interpretability</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **[AmongLLMs](https://github.com/haplesshero13/AmongLLMs)**<br>
-✏️ YOUR WORDS: what the project studies + what you built.<br>
 <sub>Python · LLM agents · research team</sub>
 
 </td>
@@ -46,7 +44,6 @@ A Canvas-style learning platform.<br>
 <td width="50%" valign="top">
 
 **[Photoshop-style image editor](https://github.com/ellapitts/Photoshop-Like-Application-)**<br>
-✏️ YOUR WORDS: one sentence on what it can do.<br>
 <sub>Java</sub>
 
 </td>
@@ -56,20 +53,11 @@ A Canvas-style learning platform.<br>
 ### A few questions people ask me
 
 <details>
-<summary><b>How did you get from languages to computer science?</b></summary>
-<br>
-
-✏️ YOUR WORDS: 2-3 sentences. The real story, not the polished one.
-
-</details>
-
-<details>
 <summary><b>What are you working on right now?</b></summary>
 <br>
 
 * Research: part of a team studying how LLM agents behave in the social deduction game *Among Us*.
 * Graduate research assistant: running day-to-day operations for a large participant study.
-* ✏️ YOUR WORDS: one thing you're building or learning this month.
 
 </details>
 
@@ -80,14 +68,6 @@ A Canvas-style learning platform.<br>
 Python, Java, TypeScript, JavaScript, HTML/CSS · scikit-learn, LLM APIs (OpenRouter, Gemini) · Git, FastAPI, React, Node.js, Jupyter
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellapitts&layout=compact&hide_border=true&bg_color=00000000&title_color=b07cc6&text_color=8a8a9a" alt="Most used languages">
-
-</details>
-
-<details>
-<summary><b>Ask me about...</b></summary>
-<br>
-
-✏️ YOUR WORDS: 2-3 fun things. Ideas: Vienna, a favorite German word, matcha spots in Boston, Spoons.
 
 </details>
 
