@@ -13,6 +13,7 @@
 <br>
 
 I'm a Computer Science master's student at Northeastern. Before CS, I studied German and Spanish at University College Dublin, which is where I started thinking about how people and technology meet and connect, especially through language.
+
 Now I'm interested in the intersection of machine learning research and practical AI systems—specifically how LLMs and agents reason, communicate, and behave with each other, and how we can evaluate and understand them well enough to trust them in real-world workflows.
 
 ### Things I've made
@@ -22,12 +23,14 @@ Now I'm interested in the intersection of machine learning research and practica
 <td width="50%" valign="top">
 
 **[Does Localization Inform Editing?](https://github.com/ellapitts/knowledge-localization-replication)**<br>
+I replicated Hase et al. (2023) on GPT-2 XL to test whether causal tracing predicts the best layer for a ROME edit. It didn't.<br>
 <sub>Python · PyTorch · GPT-2 XL · interpretability</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **[AmongLLMs](https://github.com/haplesshero13/AmongLLMs)**<br>
+A research project on deception in LLM agents. I worked on the game UI, the human trials, and writing the paper.<br>
 <sub>Python · LLM agents · research team</sub>
 
 </td>
@@ -43,13 +46,14 @@ A Canvas-style learning platform.<br>
 <td width="50%" valign="top">
 
 **[Photoshop-style image editor](https://github.com/ellapitts/Photoshop-Like-Application-)**<br>
+A Java image editor with a GUI, a command line and script mode, built with MVC.<br>
 <sub>Java</sub>
 
 </td>
 </tr>
 </table>
 
-### A few questions people ask me
+### More about me
 
 <details>
 <summary><b>What are you working on right now?</b></summary>
