@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/ellapitts"><img src="https://img.shields.io/badge/LinkedIn-ellapitts-b07cc6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:pitts.ell@northeastern.edu"><img src="https://img.shields.io/badge/Email-say_hi-e3b5dc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<!-- When your site is live, add: <a href="https://ellapitts.github.io"><img src="https://img.shields.io/badge/Website-ellapitts.github.io-9b5fb5?style=for-the-badge" alt="Website"></a> -->
+<a href="https://ellapitts.github.io"><img src="https://img.shields.io/badge/Website-ellapitts.github.io-9b5fb5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 
 </div>
 
